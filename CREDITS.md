@@ -1,0 +1,158 @@
+# Crédits des photos
+
+Toutes les photos viennent de Pexels, sous la licence Pexels (usage gratuit, y compris commercial).
+Police : « Sapea Texte » et « Sapea Logo », tirées d'Archivo (largeur et graisse réglées, fichiers renommés), licence SIL Open Font (voir fonts/OFL.txt).
+Icônes : dessinées pour la maquette.
+
+- art-001.webp : T-shirt court orange ocre : https://www.pexels.com/photo/a-person-holding-a-clothes-hanger-with-orange-shirt-8148577/
+- art-002.webp : T-shirt blanc en coton : https://www.pexels.com/photo/white-shirt-on-a-black-hanger-8148576/
+- art-003.webp : T-shirt oversize rose : https://www.pexels.com/photo/pink-long-sleeve-shirt-hanging-on-white-metal-bar-9558761/
+- art-004.webp : T-shirt court rayé noir et violet : https://www.pexels.com/photo/39457542/
+- art-005.webp : Débardeur côtelé vert : https://www.pexels.com/photo/39457694/
+- art-006.webp : Top blanc à fines bretelles et boutons : https://www.pexels.com/photo/39457670/
+- art-007.webp : Top à bretelles nouées imprimé feuilles de palmier : https://www.pexels.com/photo/39457719/
+- art-008.webp : Chemisier rouge à petites fleurs, à nouer : https://www.pexels.com/photo/39457572/
+- art-009.webp : Chemise courte rouge à poches et cordon : https://www.pexels.com/photo/39457718/
+- art-010.webp : Chemisier vintage à motif géométrique pastel : https://www.pexels.com/photo/hand-holding-a-wooden-hanger-with-elegant-top-7679742/
+- art-011.webp : Blouse blanche ajourée à volants (dos) : https://www.pexels.com/photo/39457714/
+- art-012.webp : Gilet en grosse maille rouge : https://www.pexels.com/photo/bright-red-knit-cardigan-on-hanger-display-36129313/
+- art-013.webp : Gilet en maille beige à nœud lavallière : https://www.pexels.com/photo/a-cream-sweater-hanging-on-a-clothes-hanger-13918752/
+- art-014.webp : Pull torsadé blanc crème : https://www.pexels.com/photo/9185787/
+- art-015.webp : Pull ajouré rose à col V : https://www.pexels.com/photo/pink-v-neck-shirt-on-white-plastic-clothes-hanger-8386642/
+- art-016.webp : Haut en maille vert d'eau à col boutonné : https://www.pexels.com/photo/unrecognizable-female-in-room-with-clothes-collection-6347593/
+- art-017.webp : Sweat à capuche violet lilas : https://www.pexels.com/photo/6311597/
+- art-018.webp : Sweat oversize blanc : https://www.pexels.com/photo/9558772/
+- art-019.webp : Jean skinny taille haute troué : https://www.pexels.com/photo/39457662/
+- art-020.webp : Pile de jeans délavés : https://www.pexels.com/photo/4210866/
+- art-021.webp : Jean bleu clair droit : https://www.pexels.com/photo/4210864/
+- art-022.webp : Jean bleu délavé à boutons : https://www.pexels.com/photo/jeans-on-white-background-17720437/
+- art-023.webp : Pantalon 7/8 jaune avec ceinture marron : https://www.pexels.com/photo/39457559/
+- art-024.webp : Pantalon cargo lilas : https://www.pexels.com/photo/39457564/
+- art-025.webp : Pantalon large blanc à fines rayures : https://www.pexels.com/photo/39457702/
+- art-026.webp : Jupe mi-longue rouge à pois : https://www.pexels.com/photo/39457516/
+- art-027.webp : Jupe à carreaux marron : https://www.pexels.com/photo/young-woman-in-casual-outfit-standing-confidently-31411871/
+- art-028.webp : Jupe évasée blanche à pois noirs : https://www.pexels.com/photo/stylish-woman-in-polka-dot-fashion-outfit-38381341/
+- art-029.webp : Mini-jupe noire imprimé plumes : https://www.pexels.com/photo/39457697/
+- art-030.webp : Short en jean taille haute à ceinture : https://www.pexels.com/photo/39457543/
+- art-031.webp : Short en jean jaune à bords francs : https://www.pexels.com/photo/39457674/
+- art-032.webp : Robe tunique à grandes fleurs : https://www.pexels.com/photo/19895949/
+- art-033.webp : Robe rouge à volants froncés : https://www.pexels.com/photo/19895956/
+- art-034.webp : Robe droite prune à encolure V : https://www.pexels.com/photo/19895960/
+- art-035.webp : Robe vintage fleurie à col : https://www.pexels.com/photo/elegant-vintage-floral-dress-hanging-in-closet-31683080/
+- art-036.webp : Robe longue jaune à fronces : https://www.pexels.com/photo/summer-dress-and-straw-hat-17151139/
+- art-037.webp : Robe longue vert menthe à manches cape : https://www.pexels.com/photo/elegant-mint-green-dress-in-stylish-closet-37002319/
+- art-038.webp : Robe chemise vert d'eau : https://www.pexels.com/photo/still-life-with-dress-and-paintings-15976365/
+- art-039.webp : Trench camel ceinturé : https://www.pexels.com/photo/5424917/
+- art-040.webp : Blazer beige (dos) : https://www.pexels.com/photo/photograph-of-a-jacket-on-a-wooden-hanger-6909817/
+- art-041.webp : Veste matelassée en patchwork de denim : https://www.pexels.com/photo/6765178/
+- art-042.webp : Surchemise rose vif : https://www.pexels.com/photo/5480696/
+- art-043.webp : Veste en jean blanche : https://www.pexels.com/photo/hanged-clothes-on-a-clothes-rack-4641824/
+- art-044.webp : Veste jaune à col zippé : https://www.pexels.com/photo/7679684/
+- art-045.webp : Long manteau camel : https://www.pexels.com/photo/woman-wearing-coat-on-a-square-19371784/
+- art-046.webp : Baskets en toile rouges : https://www.pexels.com/photo/1240892/
+- art-048.webp : Baskets roses à plateforme : https://www.pexels.com/photo/1346187/
+- art-049.webp : Bottines camel à talon : https://www.pexels.com/photo/botin-natural-27256473/
+- art-050.webp : Bottines noires lacées à talon : https://www.pexels.com/photo/botines-negro-27274306/
+- art-051.webp : Bottes hautes marron lacées : https://www.pexels.com/photo/leather-boots-on-red-background-27141850/
+- art-052.webp : Escarpins rouges vernis : https://www.pexels.com/photo/336372/
+- art-053.webp : Escarpins noirs : https://www.pexels.com/photo/27204280/
+- art-054.webp : Escarpins gris imprimé croco : https://www.pexels.com/photo/27204284/
+- art-055.webp : Sandales en cuir marron à bride : https://www.pexels.com/photo/elegant-brown-leather-strap-heeled-sandals-36581188/
+- art-056.webp : Sandales à talon ajourées à strass : https://www.pexels.com/photo/28387113/
+- art-057.webp : Sac à main vert à deux anses : https://www.pexels.com/photo/23223836/
+- art-058.webp : Cabas rose matelassé : https://www.pexels.com/photo/23223829/
+- art-059.webp : Sac plissé bordeaux : https://www.pexels.com/photo/23223831/
+- art-060.webp : Sac à main marron kaki : https://www.pexels.com/photo/23223838/
+- art-061.webp : Sac à chaîne blanc à fleurs bleues : https://www.pexels.com/photo/904350/
+- art-062.webp : Sac à main corail structuré : https://www.pexels.com/photo/a-person-holding-a-camera-5717971/
+- art-063.webp : Lunettes de soleil rondes à verres miroir : https://www.pexels.com/photo/701877/
+- art-064.webp : Lunettes de soleil rondes en métal : https://www.pexels.com/photo/343720/
+- art-065.webp : Chapeau de paille à ruban noir : https://www.pexels.com/photo/984619/
+- art-066.webp : Chapeau de soleil orange tressé : https://www.pexels.com/photo/1078975/
+- art-067.webp : Bracelets fins à breloques : https://www.pexels.com/photo/1191531/
+- art-068.webp : Boucles d'oreilles à pompons bleus : https://www.pexels.com/photo/1413420/
+- art-069.webp : Créoles dorées torsadées : https://www.pexels.com/photo/3266700/
+- art-070.webp : Collier doré à perles tressées : https://www.pexels.com/photo/1454172/
+- art-071.webp : Foulard satiné orange à motif : https://www.pexels.com/photo/close-up-of-woman-adjusting-colorful-scarf-31193085/
+- art-072.webp : Foulard en satin multicolore : https://www.pexels.com/photo/elegant-woman-in-colorful-headscarf-and-pearls-31744190/
+- art-073.webp : T-shirt noir uni : https://www.pexels.com/photo/a-black-shirt-hanging-on-the-wall-8532616/
+- art-074.webp : T-shirt blanc oversize : https://www.pexels.com/photo/white-t-shirt-hanging-on-a-hanger-18257675/
+- art-075.webp : Chemisette bleu marine en lin : https://www.pexels.com/photo/dark-blue-shirt-on-hanger-22441317/
+- art-076.webp : T-shirt oversize anthracite : https://www.pexels.com/photo/28758241/
+- art-077.webp : Chemise vert sauge à col boutonné : https://www.pexels.com/photo/9594940/
+- art-078.webp : Chemise bleu clair : https://www.pexels.com/photo/blue-button-up-shirt-hanging-on-white-metal-bar-9558723/
+- art-079.webp : Chemise à rayures vertes et blanches : https://www.pexels.com/photo/green-and-white-striped-button-up-shirt-11485035/
+- art-080.webp : Chemise à carreaux jaune et vert : https://www.pexels.com/photo/brown-black-and-white-plaid-button-up-shirt-4062841/
+- art-081.webp : Surchemise beige à poches : https://www.pexels.com/photo/brown-long-sleeve-shirt-hanging-on-black-metal-rack-7671168/
+- art-082.webp : Sweat à capuche beige : https://www.pexels.com/photo/6311605/
+- art-083.webp : Sweat à capuche gris chiné : https://www.pexels.com/photo/6311393/
+- art-084.webp : Sweat à capuche jaune moutarde : https://www.pexels.com/photo/1183266/
+- art-085.webp : Pull en maille rayé marine et gris : https://www.pexels.com/photo/gray-and-black-striped-crew-neck-top-45982/
+- art-086.webp : Pull jacquard marron à motif rennes : https://www.pexels.com/photo/analog-camera-on-sweaters-13886610/
+- art-087.webp : Pull bleu roi à empiècement blanc : https://www.pexels.com/photo/stylish-young-man-in-blue-sweater-outdoors-31009744/
+- art-088.webp : Jean à boutons : https://www.pexels.com/photo/photo-of-denim-jeans-with-buttons-13976002/
+- art-089.webp : Jean brut bleu foncé : https://www.pexels.com/photo/16390584/
+- art-090.webp : Pile de jeans du clair au brut : https://www.pexels.com/photo/4210863/
+- art-091.webp : Pantalon droit kaki clair : https://www.pexels.com/photo/man-legs-with-elegant-shoes-9464625/
+- art-092.webp : Pantalon droit rouge : https://www.pexels.com/photo/stylish-man-in-red-trousers-in-baku-urban-setting-37897870/
+- art-093.webp : Pantalon beige à pinces : https://www.pexels.com/photo/a-man-in-a-white-sweater-and-tan-pants-16238583/
+- art-094.webp : Bermuda en jean délavé troué : https://www.pexels.com/photo/close-up-of-jean-shorts-16390573/
+- art-095.webp : Short camel : https://www.pexels.com/photo/a-person-wearing-white-shoes-9045415/
+- art-096.webp : Doudoune en denim patchwork à col mouton : https://www.pexels.com/photo/6764033/
+- art-097.webp : Perfecto en cuir noir : https://www.pexels.com/photo/1124468/
+- art-098.webp : Veste façon peau lainée marron : https://www.pexels.com/photo/clothes-on-hooks-on-wall-8113000/
+- art-099.webp : Blazer vert d'eau : https://www.pexels.com/photo/elegant-beige-suit-jacket-hanging-on-rustic-wall-37524688/
+- art-102.webp : Baskets en toile marine à lacets marron : https://www.pexels.com/photo/pair-of-blue-low-top-shoes-1447262/
+- art-104.webp : Baskets de running blanches : https://www.pexels.com/photo/1464625/
+- art-106.webp : Baskets blanches en toile : https://www.pexels.com/photo/two-pairs-of-white-sneakers-on-brown-wooden-flooring-267326/
+- art-107.webp : Bottines chelsea en cuir marron : https://www.pexels.com/photo/stylish-leather-boots-in-warm-natural-light-35654972/
+- art-108.webp : Bottines lacées en daim beige : https://www.pexels.com/photo/stylish-leather-boots-on-rustic-wooden-floor-30156661/
+- art-109.webp : Mocassins bleus et rouges à mors : https://www.pexels.com/photo/267301/
+- art-110.webp : Mocassins noirs en cuir : https://www.pexels.com/photo/top-view-of-black-loafers-on-brick-pavement-31065907/
+- art-111.webp : Casquette vert foncé : https://www.pexels.com/photo/1484807/
+- art-112.webp : Casquette trucker blanche et noire : https://www.pexels.com/photo/9558264/
+- art-113.webp : Montre à cadran blanc et bracelet cuir marron : https://www.pexels.com/photo/236915/
+- art-114.webp : Montre à cadran bleu nuit : https://www.pexels.com/photo/277390/
+- art-115.webp : Sac à dos kaki à rabat noir : https://www.pexels.com/photo/2081199/
+- art-116.webp : Sacoche en cuir camel : https://www.pexels.com/photo/1152077/
+- art-117.webp : Lot de ceintures en cuir noir et marron : https://www.pexels.com/photo/colorful-leather-belts-on-dark-background-31959214/
+- art-118.webp : Polo en maille marron rayé : https://www.pexels.com/photo/28259757/
+- art-119.webp : Lot de deux chemises à carreaux : https://www.pexels.com/photo/7988717/
+- art-120.webp : Pantalon vert menthe : https://www.pexels.com/photo/7988712/
+- art-121.webp : Short en velours beige : https://www.pexels.com/photo/28259747/
+- art-122.webp : Robe rose à petits pois : https://www.pexels.com/photo/a-beautiful-baby-dress-on-a-pink-surface-7988714/
+- art-123.webp : Robe blanche à manches volantées : https://www.pexels.com/photo/7988713/
+- art-124.webp : Manteau en fausse fourrure blanche : https://www.pexels.com/photo/children-s-fashion-clothing-on-unique-hangers-28907988/
+- art-125.webp : Ballerines noires à nœud : https://www.pexels.com/photo/elegant-black-children-s-shoes-on-green-background-39256094/
+- art-126.webp : Petites baskets rouges à lacets : https://www.pexels.com/photo/close-up-photo-of-pair-of-red-low-top-baby-sneakers-2375019/
+- art-127.webp : Ballerines dorées à bride : https://www.pexels.com/photo/elegant-metallic-baby-shoes-on-wooden-surface-41085182/
+- art-128.webp : Lot de vêtements d'enfant beige et marron : https://www.pexels.com/photo/stylish-brown-and-beige-child-s-clothing-rack-28259750/
+- art-129.webp : Lot de deux pyjamas bébé clairs : https://www.pexels.com/photo/baby-rompers-on-hangers-under-a-shelf-with-framed-pictures-and-an-old-camera-19265679/
+- ed-hero-achat-1.webp : Une femme aux cheveux afro sourit en regardant une robe à fleurs dans une friperie : https://www.pexels.com/photo/8387148/
+- ed-hero-achat-2.webp : Un homme et une femme en tenues vintage posent devant un portant de friperie : https://www.pexels.com/photo/6069964/
+- ed-hero-achat-3.webp : Deux amies assises derrière une pile de vêtements colorés : https://www.pexels.com/photo/6069554/
+- ed-hero-vente-1.webp : Un homme photographie une chemise à carreaux avec son téléphone pour la vendre : https://www.pexels.com/photo/7621039/
+- ed-hero-vente-2.webp : Une femme souriante présente un haut en maille vert devant un portant : https://www.pexels.com/photo/6347595/
+- ed-hero-vente-3.webp : Une vendeuse souriante, un colis prêt à partir entre les mains : https://www.pexels.com/photo/7289733/
+- ed-banniere-1.webp : Des vestes en cuir alignées sur un portant, du camel au noir : https://www.pexels.com/photo/jackets-on-hangers-7679725/
+- ed-banniere-2.webp : Deux femmes en manteaux et vestes camel dans une boutique : https://www.pexels.com/photo/5424918/
+- ed-banniere-3.webp : Un groupe d'amis en tenues décontractées fait un selfie au parc : https://www.pexels.com/photo/friends-smiling-while-taking-selfie-8556342/
+- ed-quiz-1.webp : Deux femmes choisissent une robe à fleurs dans une boutique : https://www.pexels.com/photo/8386647/
+- ed-quiz-2.webp : Un homme en t-shirt blanc photographie une chemise à carreaux : https://www.pexels.com/photo/a-man-taking-a-photo-of-a-plaid-long-sleeve-shirt-7621036/
+- ed-quiz-3.webp : Des robes d'enfant claires suspendues à un portant en plein air : https://www.pexels.com/photo/dresses-at-the-exhibition-at-the-market-16063792/
+- ed-quiz-4.webp : Un homme et une femme en gilets de jean devant des portants de vêtements : https://www.pexels.com/photo/7679740/
+- ed-poche-1.webp : Deux amies tout sourire se prennent en photo avec un téléphone : https://www.pexels.com/photo/5047099/
+- ed-connexion-1.webp : Un homme et une femme au chapeau regardent ensemble un téléphone dans un café : https://www.pexels.com/photo/friends-using-a-smartphone-5428942/
+- ed-aide-1.webp : Une femme ferme un colis en carton entourée de vêtements : https://www.pexels.com/photo/6347517/
+- ed-aide-2.webp : Deux amies assises sur un canapé regardent un téléphone : https://www.pexels.com/photo/women-looking-at-the-screen-of-a-cellphone-8374456/
+- ed-aide-3.webp : Une femme essaie un haut devant son miroir, à la maison : https://www.pexels.com/photo/6347600/
+- ed-page-vendre-1.webp : Trois amies discutent assises dehors, à Accra : https://www.pexels.com/photo/36601543/
+- ed-page-vendre-2.webp : Des hauts en maille pastel sur un portant dans une chambre : https://www.pexels.com/photo/wardrobe-with-clothes-on-hangers-near-bed-at-home-6347597/
+- ed-page-vendre-3.webp : Un vendeur souriant accoudé à un colis en carton : https://www.pexels.com/photo/7289736/
+- ed-page-vendre-4.webp : Un homme au chapeau et une femme au bandana assis dos à dos, leurs téléphones en main : https://www.pexels.com/photo/man-and-woman-sitting-while-using-cellphones-4252245/
+- ed-blog-1.webp : Une femme fouille un portant rempli dans une friperie : https://www.pexels.com/photo/woman-in-yellow-long-sleeve-shirt-holding-white-and-black-scarf-6068971/
+- ed-blog-2.webp : Des t-shirts sèchent au soleil sur une corde à linge : https://www.pexels.com/photo/4495705/
+- ed-blog-3.webp : Une femme en haut rouge coud à la machine : https://www.pexels.com/photo/3738088/
+- ed-blog-4.webp : Des mains tatouées nettoient une basket avec une brosse : https://www.pexels.com/photo/a-tattooed-person-cleaning-a-shoe-4914661/
+- ed-blog-5.webp : Une femme aux dreadlocks trie des vêtements dans un atelier : https://www.pexels.com/photo/pretty-woman-looking-at-a-shirt-6995107/
+- ed-blog-6.webp : Une femme en robe fleurie pose sur un perron pendant qu'une amie la photographie : https://www.pexels.com/photo/5047100/
